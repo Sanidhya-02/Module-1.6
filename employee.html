@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Employee Management System</title>
+  <script src="./employee_details.js"></script>
+</head>
+<body>
+   <h1>Employee Management System</h1>
+
+   <!-- employees are hardcoded -->
+   <div>
+    <button onclick="displayEmloyees()">Show All Employees</button>
+    <button onclick="calculateTotalSalaries()">Calculate Total Salaries</button>
+    <button onclick="displayHREmployees()">Display HR Employees</button>
+    <fieldset style="width: fit-content; border-radius: 8px;">
+        <legend>Find Employee</legend>
+        <label> Enter Employee ID</label> <br> 
+        <input type="number" id="empID" min="1" max="3"> <br>
+        <button onclick="findEmployeeById()">Find Employee by ID </button>
+    </fieldset>
+  </div>
+
+ <div id="employeesDetails"></div>
+</body>
+</html>
